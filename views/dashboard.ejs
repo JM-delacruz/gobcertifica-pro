@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CertificaPro - Panel SuperAdmin</title>
+
+    <!-- Tailwind CSS -->
+    <link href="/css/styles.css" rel="stylesheet" />  
+    <link href="/css/output.css" rel="stylesheet" />
+  </head>
+
+  <body class="bg-gradient-to-br from-gray-50 to-blue-100 text-gray-800 min-h-screen flex flex-col items-center">
+
+    <!-- Navbar moderna -->
+    <nav class="bg-white/90 backdrop-blur-md shadow-md w-full">
+      <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between px-6 py-3">
+        <div class="flex items-center gap-2 mb-2 sm:mb-0">
+          <span class="text-2xl">🚀</span>
+          <h1 class="text-2xl font-bold text-blue-600">CertificaPro</h1>
+        </div>
+
+        <div class="flex flex-wrap justify-center gap-4 text-sm font-medium text-gray-700">
+          <a href="/" class="hover:text-blue-600 transition">🏠 Inicio</a>
+          <a href="/certificaciones" class="hover:text-blue-600 transition">📜 Certificaciones</a>
+          <a href="/proyectos" class="hover:text-blue-600 transition">🧩 Proyectos</a>
+          <a href="/logout" class="text-gray-500 hover:text-red-600 transition">⇠ Salir</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Contenido principal -->
+    <main class="bg-white shadow-lg rounded-2xl p-8 w-full max-w-md mt-8 text-center">
+      <h2 class="text-xl font-bold mb-6 text-gray-800">
+        Bienvenido, <span class="text-blue-600">SuperAdmin</span> 🚀
+      </h2>
+
+      <div class="grid gap-4 text-center">
+        <div>
+          <h3 class="text-gray-600 text-sm uppercase">Usuarios activos</h3>
+          <p class="text-3xl font-bold text-blue-700">124</p>
+        </div>
+        <div>
+          <h3 class="text-gray-600 text-sm uppercase">Certificaciones</h3>
+          <p class="text-3xl font-bold text-blue-700">8</p>
+        </div>
+        <div>
+          <h3 class="text-gray-600 text-sm uppercase">Proyectos</h3>
+          <p class="text-3xl font-bold text-blue-700">3</p>
+        </div>
+      </div>
+
+      <div class="mt-6 text-gray-600 text-sm">
+        <h4 class="font-semibold mb-1">Resumen general</h4>
+        <p>
+          Desde este panel podrás gestionar los proyectos de certificación, añadir temarios,
+          configurar test y revisar los pagos realizados por los alumnos.
+        </p>
+      </div>
+    </main>
+
+  </body>
+</html>
